@@ -1,0 +1,8 @@
+[2026-11-10 08:41:04] ========== Début du pipeline CI ==========
+[2026-11-10 08:41:04] Clonage du dépôt...
+Cloning into '/mnt/c/Users/user/tp-bash/projet-ci'...
+remote: Repository not found.
+fatal: repository 'https://github.com/nom-utilisateur/nom-repository.git/' not found
+[2026-11-10 08:41:07] ERREUR : pipeline interrompu à la ligne 42.
+[2026-11-10 08:42:15] ========== Début du pipeline CI ==========
+[2026-11-10 08:42:15] Erreur : URL du dépôt manquante.
